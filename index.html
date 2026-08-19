@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pushkar Singh — Web Developer</title>
+<meta name="description" content="Portfolio of Pushkar Singh, fresher web developer. Skills, projects and contact details.">
+
+<!-- ===================================================================
+  EDIT ME: Replace "PUSHKAR-EDIT" everywhere in this file with your name.
+  Search for PUSHKAR-EDIT comments to find every spot you should personalize.
+==================================================================== -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="top">
+  <div class="nav__inner">
+    <a class="nav__logo" href="#top">Pushkar Singh<span class="cursor-blink">_</span></a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="navMenu" class="nav__menu">
+      <a href="#about">about</a>
+      <a href="#skills">skills</a>
+      <a href="#projects">projects</a>
+      <a href="#experience">experience</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="home">
+    <div class="hero__inner">
+      <p class="tag">v1.0.0 — initial release</p>
+      <!-- PUSHKAR-EDIT: your name -->
+      <h1 class="hero__name">Pushkar Singh</h1>
+      <!-- PUSHKAR-EDIT: your one-line role/tagline -->
+      <p class="hero__role">Web Developer, fresher edition — I build things for the browser and ship them.</p>
+
+      <div class="terminal" role="img" aria-label="Terminal window showing a short introduction: who am I, my role, and my current status.">
+        <div class="terminal__bar">
+          <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+          <span class="terminal__title">bash — Pushkar@portfolio</span>
+        </div>
+        <pre class="terminal__body" id="terminalBody" aria-hidden="true"></pre>
+      </div>
+
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#projects">View projects</a>
+        <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        <!-- PUSHKAR-EDIT: link this to your actual resume PDF once you have one -->
+        <a class="btn btn--ghost" href="#" download>Download résumé</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="section" id="about">
+    <p class="tag">v1.0.1 — about</p>
+    <div class="file-card">
+      <div class="file-card__bar">
+        <span class="file-card__dot"></span>
+        <span class="file-card__name">README.md</span>
+      </div>
+      <div class="file-card__body">
+        <!-- PUSHKAR-EDIT: your real bio, 3-5 sentences -->
+        <p>
+          I'm a fresher web developer who likes turning plain requirements into interfaces
+          people actually enjoy using. Most of my learning has come from building small,
+          complete projects rather than tutorials I never finished — you'll find a few of
+          them below.
+        </p>
+        <p>
+          I'm comfortable across the front end (HTML, CSS, JavaScript, React) and the basics
+          of the back end (Node.js, Express, REST APIs), and I'm currently looking for my
+          first full-time role where I can keep growing fast.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section class="section" id="skills">
+    <p class="tag">v1.0.2 — skills</p>
+    <h2 class="section__heading">What I work with</h2>
+    <div class="file-card">
+      <div class="file-card__bar">
+        <span class="file-card__dot"></span>
+        <span class="file-card__name">package.json</span>
+      </div>
+      <div class="file-card__body file-card__body--code">
+<pre><code><span class="punct">{</span>
+  <span class="key">"languages"</span><span class="punct">:</span> <span class="punct">[</span><span class="str">"JavaScript"</span>, <span class="str">"TypeScript"</span>, <span class="str">"HTML5"</span>, <span class="str">"CSS3"</span><span class="punct">]</span>,
+  <span class="key">"frameworks"</span><span class="punct">:</span> <span class="punct">[</span><span class="str">"React"</span>, <span class="str">"Node.js"</span>, <span class="str">"Express"</span><span class="punct">]</span>,
+  <span class="key">"tools"</span><span class="punct">:</span> <span class="punct">[</span><span class="str">"Git"</span>, <span class="str">"VS Code"</span>, <span class="str">"Figma"</span>, <span class="str">"Postman"</span><span class="punct">]</span>,
+  <span class="key">"currentlyLearning"</span><span class="punct">:</span> <span class="punct">[</span><span class="str">"Next.js"</span>, <span class="str">"MongoDB"</span><span class="punct">]</span>
+<span class="punct">}</span></code></pre>
+      </div>
+    </div>
+    <!-- PUSHKAR-EDIT: swap the arrays above for your real skills -->
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="section" id="projects">
+    <p class="tag">v1.1.0 — projects</p>
+    <h2 class="section__heading">Changelog</h2>
+    <ol class="changelog">
+
+      <li class="changelog__entry">
+        <div class="changelog__marker">
+          <span class="changelog__version">v1.2.0</span>
+          <span class="changelog__line" aria-hidden="true"></span>
+        </div>
+        <div class="changelog__content">
+          <!-- PUSHKAR-EDIT: your real project, name, description, links -->
+          <h3>Task Flow — personal task manager</h3>
+          <p>A drag-and-drop task board with boards, cards and due dates. Built to actually
+             use myself, not just to put on a resume.</p>
+          <p class="changelog__stack">React · Node.js · Express · MongoDB</p>
+          <div class="changelog__links">
+            <a href="#">Live demo</a>
+            <a href="#">Source</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="changelog__entry">
+        <div class="changelog__marker">
+          <span class="changelog__version">v1.1.0</span>
+          <span class="changelog__line" aria-hidden="true"></span>
+        </div>
+        <div class="changelog__content">
+          <h3>Weatherly — weather dashboard</h3>
+          <p>Pulls live weather by city or geolocation from a public API, with a clean
+             responsive layout for phone and desktop.</p>
+          <p class="changelog__stack">JavaScript · REST API · CSS Grid</p>
+          <div class="changelog__links">
+            <a href="#">Live demo</a>
+            <a href="#">Source</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="changelog__entry">
+        <div class="changelog__marker">
+          <span class="changelog__version">v1.0.0</span>
+          <span class="changelog__line" aria-hidden="true"></span>
+        </div>
+        <div class="changelog__content">
+          <h3>This portfolio</h3>
+          <p>The site you're looking at right now — designed, built and shipped on
+             GitHub Pages. First real project I saw through from idea to deploy.</p>
+          <p class="changelog__stack">HTML · CSS · JavaScript · GitHub Pages</p>
+          <div class="changelog__links">
+            <a href="#">Source</a>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section class="section" id="experience">
+    <p class="tag">v1.1.1 — experience</p>
+    <h2 class="section__heading">Education &amp; experience</h2>
+    <ul class="timeline">
+      <!-- PUSHKAR-EDIT: your real education / internships -->
+      <li class="timeline__item">
+        <span class="timeline__date">2023 — 2026</span>
+        <h3>BCA, Computer Application </h3>
+        <p>Vivekananda Global University , Jaipur</p>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__date">2026</span>
+        <h3>Full-Stack Web Development — self-taught / course</h3>
+        <p>Name of the course, bootcamp, or curriculum you followed</p>
+      </li>
+      <li class="timeline__item">
+        <span class="timeline__date">Summer 2025</span>
+        <h3>Web Development Intern</h3>
+        <p>Company name — one line on what you actually did</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section section--contact" id="contact">
+    <p class="tag">v1.2.0 — contact</p>
+    <h2 class="section__heading">Let's build something</h2>
+    <p class="contact__lede">
+      I'm actively looking for my first full-time role. If you have one, or just want to
+      say hi, my inbox is open.
+    </p>
+    <div class="contact__links">
+      <!-- PUSHKAR-EDIT: your real email and profile links -->
+      <a class="btn btn--primary" href="mailto:pushkar841208@gmail.com">pushkar841208@gmail.com</a>
+      <a class="btn btn--ghost" href="https://github.com/PushkarSingh007">GitHub</a>
+      <a class="btn btn--ghost" href="linkedin.com/in/pushkar-kumar-singh-92a273253">LinkedIn</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>v1.0.0 · built with HTML, CSS &amp; JS · deployed on GitHub Pages · <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
